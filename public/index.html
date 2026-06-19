@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ledger — Internal CRM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="wordmark">Ledger<span class="dot">.</span></div>
+  <div class="subhead">Internal CRM</div>
+  <nav class="nav">
+    <button class="nav-item" data-route="#/">Dashboard</button>
+    <button class="nav-item" data-route="#/contacts">Contacts</button>
+  </nav>
+  <div class="sidebar-footer">
+    <span class="poll-dot"></span>watching inbox
+  </div>
+</aside>
+
+<main id="app"></main>
+
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
